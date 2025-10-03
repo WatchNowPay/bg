@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17550389643"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17550389643');
+</script>
+<!-- Event snippet for px conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-17550389643/1fDgCK_rvaEbEIvj1rBB',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Печалби от гледане на видеа — стил TikTok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      function getCid(name) {
+        const value = `; ${document.cookie}`;
+        const parts = value.split(`; ${name}=`);
+        if (parts.length === 2) {
+          const fullCookieValue = parts.pop().split(';').shift();
+          const cidValue = fullCookieValue.split('.')[2] + '.' + fullCookieValue.split('.')[3];
+          return cidValue;
+        }
+        return null;
+      }
+
+      const cid = getCid('_ga');
+
+      // Получаем все кнопки с атрибутом onclick
+      var buttons = document.querySelectorAll('[onclick^="return gtag_report_conversion"]');
+
+      // Перебираем каждую кнопку
+      buttons.forEach(function (button) {
+        // Получаем текущее значение атрибута onclick
+        var currentOnClick = button.getAttribute('onclick');
+
+        // Извлекаем параметры из текущей ссылки
+        var urlParams = new URLSearchParams(window.location.search);
+        var keywordParam = urlParams.get('utm_term');
+        var gclidParam = urlParams.get('gclid');
+
+        // Формируем новую ссылку с параметрами
+        var newOnClick = "return gtag_report_conversion('https://weightlessly-heavensent.site/DnLrQmhs?" + "utm_term=" + keywordParam + "&gclid=" + gclidParam + "&cid=" + cid + "')";
+
+        // Заменяем текущее значение атрибута onclick новым
+        button.setAttribute('onclick', newOnClick);
+      });
+    });
+  </script>
+
+</head>
+<body>
+  <main>
+    <!-- Главный блок -->
+    <section class="hero" id="home" aria-label="Главный блок">
+      <div class="container hero-content">
+        <h1>Искате ли да печелите от гледане на видеа?</h1>
+        <p>Всичко, което трябва да направите, е да се регистрирате в Telegram, да се абонирате и да гледате кратки видеа. За всяко гледане получавате пари в акаунта си.</p>
+        <button onclick="return gtag_report_conversion('https://weightlessly-heavensent.site/DnLrQmhs')" class="btn btn-cta btn-lg">Започнете да печелите</button>
+      </div>
+    </section>
+
+    <!-- Второй блок: картинка слева, текст справа -->
+    <section class="section two-col-section" id="earn" aria-label="Как начать зарабатывать">
+      <div class="container two-col">
+        <div class="col media">
+          <div class="device-frame">
+            <img src="./images/2.png" alt="Снимка на приложението" class="device-img" />
+          </div>
+        </div>
+        <div class="col content">
+          <h2>Искате ли да спечелите пари за няколко минути?</h2>
+          <ol class="steps">
+            <li>
+              <h3>Изберете видеа от нашата страница за печалби.</h3>
+              <p>Предлагаме най-добрите видеа от блогъри, които искат да популяризират видеата си.</p>
+            </li>
+            <li>
+              <h3>Гледайте и оценете видеото</h3>
+              <p>Повечето видеа са много кратки, и хиляди хора вече са спечелили от гледането им. Гледането на повечето видеа отнема от 1 до 3 минути.</p>
+            </li>
+            <li>
+              <h3>Получете награда.</h3>
+              <p>За всяко видео, което гледате, ще получите награда: 1 видео = 1 евро. Изтеглете на картата!</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Третий блок: как заработать -->
+    <section class="section section-muted" id="how-to" aria-label="Как я могу заработать деньги?">
+      <div class="container">
+        <h2>Как мога да спечеля пари?</h2>
+        <div class="cards three">
+          <article class="card">
+            <img src="./images/3DPSDFluencyStyleVectorIllustrationTelegram.jpeg" alt="Telegram" class="card-img" />
+            <p>Просто се регистрирайте в нашия Telegram.</p>
+          </article>
+          <article class="card">
+            <img src="./images/33.jpg" alt="Пари" class="card-img" />
+            <p>Гледайте интересни и забавни видеа.</p>
+          </article>
+          <article class="card">
+            <img src="./images/HowtoMakeaReelonInstagramin2025inJust4EasySteps.jpeg" alt="Видео" class="card-img" />
+            <p>Печелете гледания за всяко видео</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Четвёртый блок: 4 колонки с иконками -->
+    <section class="section" id="features" aria-label="Преимущества">
+      <div class="container">
+        <div class="cards four features">
+          <article class="feature">
+            <div class="icon" aria-hidden="true">▶️</div>
+            <h3>Печалби от видеа</h3>
+            <p>Печалбите в интернет са достъпни чрез гледане на видеа и рилсове в популярното приложение TikTok.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">🎵</div>
+            <h3>TikTok</h3>
+            <p>Просто гледайте видеа и печелете всеки ден, получавайки награда за активността.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">💶</div>
+            <h3>Пари от видеа</h3>
+            <p>Удобен начин за печалба - гледайте видеа и харесвайте съдържанието в мрежата TikTok.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">👀</div>
+            <h3>Гледане на видеа</h3>
+            <p>Не пропускайте възможността да печелите пари, прекарвайки време в гледане на интересни видеа.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Пятый блок: отзывы -->
+    <section class="section section-muted" id="reviews" aria-label="Отзывы пользователей">
+      <div class="container">
+        <h2>Какво казват хората за нас</h2>
+        <div class="cards testimonials-grid">
+          <article class="testimonial">
+            <img src="./images/e610d339.jpeg" alt="СТАР ЛАРСЪН" class="avatar" />
+            <p class="quote">Започнах да печеля пари, просто гледайки видеа и скролвайки рилсове в TikTok. Толкова е лесно и вълнуващо!</p>
+            <div class="name">СТАР ЛАРСЪН</div>
+          </article>
+          <article class="testimonial">
+            <img src="./images/Без названия (2).jpeg" alt="ЕЛЪН ДЖОНСЪН" class="avatar" />
+            <p class="quote">Гледането на видеа и печеленето на пари в TikTok е чудесна възможност да получаваш доходи всеки ден без усилие.</p>
+            <div class="name">ЕЛЪН ДЖОНСЪН</div>
+          </article>
+          <article class="testimonial">
+            <img src="./images/Без названия.jpeg" alt="БЪРТИ НОРТЪН" class="avatar" />
+            <p class="quote">Печалбите от гледане на видеа и рилсове в TikTok станаха допълнителен източник на доходи за мен. Просто и удобно.</p>
+            <div class="name">БЪРТИ НОРТЪН</div>
+          </article>
+          <article class="testimonial">
+            <img src="./images/Без названия (1).jpeg" alt="ПОЛ ХАНСЪН" class="avatar" />
+            <p class="quote">Сега получавам пари за това, че прекарвам време в TikTok, гледайки видеа и скролвайки рилсове. Чудесно е!</p>
+            <div class="name">ПОЛ ХАНСЪН</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 TikEarn. Неофициален уебсайт. TikTok е търговска марка на ByteDance.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
